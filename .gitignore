@@ -1,0 +1,40 @@
+# Build outputs
+target/
+build/
+dist/
+out/
+*.class
+*.jar
+*.war
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Database & user uploads
+*.db
+*.sqlite
+*.sql.gz
+uploads/
+
+# OS
+Thumbs.db
+desktop.ini
